@@ -1,0 +1,7 @@
+/ {
+    my_led_sensor {
+        compatible = "custom,led-sensor";
+        gpios = <&gpio0 0 GPIO_ACTIVE_HIGH>;
+        status = "okay";
+    };
+};

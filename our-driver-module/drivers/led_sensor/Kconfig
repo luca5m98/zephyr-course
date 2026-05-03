@@ -1,0 +1,8 @@
+# Config menu
+config LED_SENSOR
+    bool "Custom LED Sensor Driver"
+    default y
+    depends on DT_HAS_CUSTOM_LED_SENSOR_ENABLED
+    select SENSOR
+    help
+      Habilita el driver de sensor customizado para controlar el LED.
