@@ -1,4 +1,3 @@
-/* Driver implementation */
 #define DT_DRV_COMPAT custom_led_sensor
 
 #include <zephyr/device.h>
@@ -10,21 +9,36 @@ struct led_sensor_config {
     struct gpio_dt_spec led_gpio;
 };
 
-/* Enciende el LED cuando se hace el fetch */
-static int led_sensor_sample_fetch(const struct device *dev, enum sensor_channel chan)
+struct led_sensor_data {
+    bool is_enabled;
+};
+
+int led_sensor_set_enabled(const struct device *dev, bool enabled)
 {
-    const struct led_sensor_config *config = dev->config;
-    gpio_pin_set_dt(&config->led_gpio, 1);
+    struct led_sensor_data *data = dev->data;
+    
+    data->is_enabled = enabled;
     return 0;
 }
 
-/* Apaga el LED cuando se hace el get */
+static int led_sensor_sample_fetch(const struct device *dev, enum sensor_channel chan)
+{
+    const struct led_sensor_config *config = dev->config;
+    struct led_sensor_data *data = dev->data;
+
+    /* El LED es encendido solo si el parámetro dinámico lo permite */
+    if (data->is_enabled) {
+        gpio_pin_set_dt(&config->led_gpio, 1);
+    }
+    
+    return 0;
+}
+
 static int led_sensor_channel_get(const struct device *dev, enum sensor_channel chan, struct sensor_value *val)
 {
     const struct led_sensor_config *config = dev->config;
     gpio_pin_set_dt(&config->led_gpio, 0);
 
-    /* Retorna valores en cero ya que no es un sensor real */
     if (val != NULL) {
         val->val1 = 0;
         val->val2 = 0;
@@ -40,6 +54,10 @@ static const struct sensor_driver_api led_sensor_api = {
 static int led_sensor_init(const struct device *dev)
 {
     const struct led_sensor_config *config = dev->config;
+    struct led_sensor_data *data = dev->data;
+
+    /* El parámetro dinámico es inicializado por defecto */
+    data->is_enabled = true;
 
     if (!gpio_is_ready_dt(&config->led_gpio)) {
         return -ENODEV;
@@ -52,8 +70,10 @@ static int led_sensor_init(const struct device *dev)
     static const struct led_sensor_config led_sensor_config_##inst = {  \
         .led_gpio = GPIO_DT_SPEC_INST_GET(inst, gpios),                 \
     };                                                                  \
+    static struct led_sensor_data led_sensor_data_##inst;               \
                                                                         \
-    DEVICE_DT_INST_DEFINE(inst, led_sensor_init, NULL, NULL,            \
+    DEVICE_DT_INST_DEFINE(inst, led_sensor_init, NULL,                  \
+                          &led_sensor_data_##inst,                      \
                           &led_sensor_config_##inst, POST_KERNEL,       \
                           CONFIG_SENSOR_INIT_PRIORITY, &led_sensor_api);
 
