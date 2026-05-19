@@ -1,0 +1,10 @@
+common:
+  tags:
+    - ring_buf
+    - ztest
+    - homework
+
+tests:
+  homework.ring_buf:
+    platform_allow: qemu_cortex_m3
+    timeout: 60

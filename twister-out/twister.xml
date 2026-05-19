@@ -1,0 +1,8 @@
+<testsuites>
+	<testsuite name="qemu_cortex_m3/ti_lm3s6965" timestamp="2026-05-18T21:02:17.751492" time="0.0" tests="1" failures="0" errors="0" skipped="0">
+		<properties>
+			<property name="version" value="v4.2.0" />
+		</properties>
+		<testcase classname="qemu_cortex_m3/ti_lm3s6965:homework.ring_buf" name="homework.ring_buf" time="0.00" />
+	</testsuite>
+</testsuites>

@@ -1,0 +1,2 @@
+"cmsis_6":"L:/Github/Curso_Zephyr/deps/modules/hal/cmsis_6":"${ZEPHYR_CMSIS_6_CMAKE_DIR}"
+"hal_nordic":"L:/Github/Curso_Zephyr/deps/modules/hal/nordic":"${ZEPHYR_HAL_NORDIC_CMAKE_DIR}"

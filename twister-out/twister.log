@@ -1,0 +1,51 @@
+2026-05-18 21:02:16,366 - twister - INFO - Using Ninja..
+2026-05-18 21:02:16,469 - twister - INFO - Zephyr version: v4.2.0
+2026-05-18 21:02:16,490 - twister - DEBUG - Running cmake script L:\Github\Curso_Zephyr\deps\zephyr\cmake\verify-toolchain.cmake
+2026-05-18 21:02:16,491 - twister - DEBUG - Calling cmake: ['C:\\Program Files\\CMake\\bin\\cmake.EXE', '-DFORMAT=json', '-P', 'L:\\Github\\Curso_Zephyr\\deps\\zephyr\\cmake\\verify-toolchain.cmake']
+2026-05-18 21:02:16,848 - twister - DEBUG - Finished running L:\Github\Curso_Zephyr\deps\zephyr\cmake\verify-toolchain.cmake
+2026-05-18 21:02:16,849 - twister - INFO - Using 'zephyr' toolchain.
+2026-05-18 21:02:17,748 - twister - DEBUG - Reading testsuite configuration files under L:\Github\Curso_Zephyr\zephyr-course\tests\ring_buf...
+2026-05-18 21:02:17,748 - twister - DEBUG - Found possible testsuite in L:\Github\Curso_Zephyr\zephyr-course\tests\ring_buf
+2026-05-18 21:02:17,750 - twister - DEBUG - No duplicates found.
+2026-05-18 21:02:17,750 - twister - DEBUG - platform filter: ['qemu_cortex_m3']
+2026-05-18 21:02:17,750 - twister - DEBUG -   vendor filter: []
+2026-05-18 21:02:17,750 - twister - DEBUG -     arch_filter: None
+2026-05-18 21:02:17,750 - twister - DEBUG -      tag_filter: None
+2026-05-18 21:02:17,750 - twister - DEBUG -     exclude_tag: None
+2026-05-18 21:02:17,750 - twister - DEBUG - Checking platform filter: ['qemu_cortex_m3']
+2026-05-18 21:02:17,750 - twister - INFO - Building initial testsuite list...
+2026-05-18 21:02:17,751 - twister - INFO - Writing JSON report L:\Github\Curso_Zephyr\zephyr-course\twister-out\testplan.json
+2026-05-18 21:02:17,803 - twister - INFO - Adding tasks to the queue...
+2026-05-18 21:02:17,803 - twister - DEBUG - adding qemu_cortex_m3/ti_lm3s6965\zephyr\homework.ring_buf
+2026-05-18 21:02:17,938 - twister - INFO - Added initial list of jobs to queue
+2026-05-18 21:02:18,282 - twister - DEBUG - Running cmake on L:\Github\Curso_Zephyr\zephyr-course\tests\ring_buf for qemu_cortex_m3/ti_lm3s6965
+2026-05-18 21:02:18,283 - twister - DEBUG - Calling cmake: ['C:\\Program Files\\CMake\\bin\\cmake.EXE', '-BL:\\Github\\Curso_Zephyr\\zephyr-course\\twister-out\\qemu_cortex_m3_ti_lm3s6965\\zephyr\\homework.ring_buf', '-DTC_RUNID=50a0957f9618770fe2627643e2540583', '-DTC_NAME=homework.ring_buf', '-DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y', '-DEXTRA_GEN_EDT_ARGS=--edtlib-Werror', '-GNinja', '-DPython3_EXECUTABLE=C:/Users/lnmar/zephyrproject/.venv/Scripts/python.exe', '-DZEPHYR_TOOLCHAIN_VARIANT=zephyr', '-SL:\\Github\\Curso_Zephyr\\zephyr-course\\tests\\ring_buf', '-DQEMU_PIPE=L:\\Github\\Curso_Zephyr\\zephyr-course\\twister-out\\qemu_cortex_m3_ti_lm3s6965\\zephyr\\homework.ring_buf\\qemu-fifo', '-DOVERLAY_CONFIG=L:\\Github\\Curso_Zephyr\\zephyr-course\\twister-out\\qemu_cortex_m3_ti_lm3s6965\\zephyr\\homework.ring_buf\\twister\\testsuite_extra.conf', '-DBOARD=qemu_cortex_m3/ti_lm3s6965']
+2026-05-18 21:02:18,610 - twister - DEBUG - Launched 16 jobs
+2026-05-18 21:02:23,422 - twister - DEBUG - Finished running cmake L:\Github\Curso_Zephyr\zephyr-course\tests\ring_buf for qemu_cortex_m3/ti_lm3s6965 in 5.14 seconds
+2026-05-18 21:02:23,424 - twister - DEBUG - build test: qemu_cortex_m3/ti_lm3s6965\zephyr\homework.ring_buf
+2026-05-18 21:02:23,424 - twister - DEBUG - Building L:\Github\Curso_Zephyr\zephyr-course\tests\ring_buf for qemu_cortex_m3/ti_lm3s6965
+2026-05-18 21:02:23,427 - twister - DEBUG - Running C:\Program Files\CMake\bin\cmake.EXE --build L:\Github\Curso_Zephyr\zephyr-course\twister-out\qemu_cortex_m3_ti_lm3s6965\zephyr\homework.ring_buf
+2026-05-18 21:02:26,401 - twister - DEBUG - Finished building L:\Github\Curso_Zephyr\zephyr-course\tests\ring_buf for qemu_cortex_m3/ti_lm3s6965 in 2.98 seconds
+2026-05-18 21:02:26,401 - twister - DEBUG - Determine test cases for test instance: qemu_cortex_m3/ti_lm3s6965\zephyr\homework.ring_buf
+2026-05-18 21:02:26,401 - twister - DEBUG - Determine test cases for test suite: homework.ring_buf
+2026-05-18 21:02:26,419 - twister - DEBUG - Test instance qemu_cortex_m3/ti_lm3s6965\zephyr\homework.ring_buf already has 8 testcase(s) known: [<TestCase homework.ring_buf.ring_buf_push_pop.fifo_order with not run>, <TestCase homework.ring_buf.ring_buf_boundaries.is_full_after_fill with not run>, <TestCase homework.ring_buf.ring_buf_boundaries.peek_does_not_consume with not run>, <TestCase homework.ring_buf.ring_buf_boundaries.pop_null_returns_einval with not run>, <TestCase homework.ring_buf.ring_buf_init.reinit_clears_state with not run>, <TestCase homework.ring_buf.ring_buf_push_pop.single_push_pop with not run>, <TestCase homework.ring_buf.ring_buf_push_pop.push_full_returns_enospc with not run>, <TestCase homework.ring_buf.ring_buf_init.fresh_state with not run>]
+2026-05-18 21:02:26,419 - twister - DEBUG - Detected 8 Ztest case(s): [homework.ring_buf.ring_buf_boundaries.is_full_after_fill, homework.ring_buf.ring_buf_boundaries.pop_null_returns_einval, homework.ring_buf.ring_buf_boundaries.peek_does_not_consume, homework.ring_buf.ring_buf_push_pop.push_full_returns_enospc, homework.ring_buf.ring_buf_push_pop.fifo_order, homework.ring_buf.ring_buf_push_pop.single_push_pop, homework.ring_buf.ring_buf_init.reinit_clears_state, homework.ring_buf.ring_buf_init.fresh_state] in L:\Github\Curso_Zephyr\zephyr-course\twister-out\qemu_cortex_m3_ti_lm3s6965\zephyr\homework.ring_buf\zephyr\zephyr.elf
+2026-05-18 21:02:26,420 - twister - DEBUG - Instance qemu_cortex_m3/ti_lm3s6965\zephyr\homework.ring_buf can't run (run:False, handler.ready:True)
+2026-05-18 21:02:26,447 - twister - INFO - 1 test scenarios (1 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
+2026-05-18 21:02:26,447 - twister - INFO - [32m0 of 1[39m executed test configurations passed (0.00%), [36m1[39m built (not run), 0 failed, 0 errored, with no warnings in 10.08 seconds.
+2026-05-18 21:02:26,447 - twister - INFO - 0 of 0 executed test cases passed (0.00%) on 0 out of total 1115 platforms (0.00%).
+2026-05-18 21:02:26,447 - twister - INFO - 8 selected test cases not executed: 8 not run (built only).
+2026-05-18 21:02:26,447 - twister - INFO - [32m0[39m test configurations executed on platforms, [36m1[39m test configurations were only built.
+2026-05-18 21:02:26,544 - twister - DEBUG - Select gcovr as the coverage tool...
+2026-05-18 21:02:26,544 - twister - DEBUG - Using gcov tool: C:\Users\lnmar\zephyr-sdk-0.17.4\arm-zephyr-eabi\bin\arm-zephyr-eabi-gcov.exe
+2026-05-18 21:02:26,544 - twister - DEBUG - Running: gcovr -r L:\Github\Curso_Zephyr\zephyr-course\app\modules\ring_buf --gcov-ignore-parse-errors=negative_hits.warn_once_per_file --gcov-executable C:\Users\lnmar\zephyr-sdk-0.17.4\arm-zephyr-eabi\bin\arm-zephyr-eabi-gcov.exe -e tests/* -e .*generated.* -e .*/tests/.* -e .*/samples/.* --exclude-branches-by-pattern (^\s*LOG_(?:HEXDUMP_)?(?:DBG|INF|WRN|ERR)\(.*)|(^\s*__ASSERT(?:_EVAL|_NO_MSG|_POST_ACTION)?\(.*) -v --merge-mode-functions=separate --json -o L:\Github\Curso_Zephyr\zephyr-course\twister-out\coverage.json L:\Github\Curso_Zephyr\zephyr-course\twister-out
+2026-05-18 21:02:26,676 - twister - DEBUG - Running: gcovr -r L:\Github\Curso_Zephyr\zephyr-course\app\modules\ring_buf -v --merge-mode-functions=separate --gcov-executable C:\Users\lnmar\zephyr-sdk-0.17.4\arm-zephyr-eabi\bin\arm-zephyr-eabi-gcov.exe -f tests/ztest -e tests/ztest/test/* --json -o L:\Github\Curso_Zephyr\zephyr-course\twister-out\ztest.json L:\Github\Curso_Zephyr\zephyr-course\twister-out
+2026-05-18 21:02:26,804 - twister - DEBUG - Coverage collected 2 reports from: L:\Github\Curso_Zephyr\zephyr-course\twister-out
+2026-05-18 21:02:26,804 - twister - DEBUG - Running: gcovr -r L:\Github\Curso_Zephyr\zephyr-course\app\modules\ring_buf -v --merge-mode-functions=separate --html L:\Github\Curso_Zephyr\zephyr-course\twister-out\coverage\index.html --html-details --add-tracefile L:\Github\Curso_Zephyr\zephyr-course\twister-out\coverage.json --add-tracefile L:\Github\Curso_Zephyr\zephyr-course\twister-out\ztest.json --json-summary-pretty --json-summary L:\Github\Curso_Zephyr\zephyr-course\twister-out\coverage_summary.json
+2026-05-18 21:02:26,987 - twister - INFO - HTML report generated: L:\Github\Curso_Zephyr\zephyr-course\twister-out\coverage\index.html
+2026-05-18 21:02:26,987 - twister - DEBUG - All coverage data processed: True
+2026-05-18 21:02:26,987 - twister - INFO - Saving reports...
+2026-05-18 21:02:26,987 - twister - INFO - Writing JSON report L:\Github\Curso_Zephyr\zephyr-course\twister-out\twister.json
+2026-05-18 21:02:26,987 - twister - INFO - Writing xunit report L:\Github\Curso_Zephyr\zephyr-course\twister-out\twister.xml...
+2026-05-18 21:02:26,988 - twister - INFO - Writing xunit report L:\Github\Curso_Zephyr\zephyr-course\twister-out\twister_report.xml...
+2026-05-18 21:02:26,989 - twister - INFO - Run completed

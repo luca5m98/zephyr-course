@@ -1,0 +1,47 @@
+cmake:
+  application:
+    configuration-dir: 'L:/Github/Curso_Zephyr/zephyr-course/tests/ring_buf'
+    source-dir: 'L:/Github/Curso_Zephyr/zephyr-course/tests/ring_buf'
+  board:
+    name: 'qemu_cortex_m3'
+    path:
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/boards/qemu/cortex_m3'
+    qualifiers: 'ti_lm3s6965'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/bindings'
+    files:
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/boards/qemu/cortex_m3/qemu_cortex_m3.dts'
+    include-dirs:
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/include'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/include/zephyr'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/common'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/vendor'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/rx'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/x86'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/xtensa'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/sparc'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/riscv'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/posix'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/arm64'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/arm'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts/arc'
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/dts'
+  kconfig:
+    extra-user-files:
+     - 'L:/Github/Curso_Zephyr/zephyr-course/twister-out/qemu_cortex_m3_ti_lm3s6965/zephyr/homework.ring_buf/twister/testsuite_extra.conf'
+    files:
+     - 'L:/Github/Curso_Zephyr/deps/zephyr/boards/qemu/cortex_m3/qemu_cortex_m3_defconfig'
+     - 'L:/Github/Curso_Zephyr/zephyr-course/tests/ring_buf/prj.conf'
+     - 'L:/Github/Curso_Zephyr/zephyr-course/twister-out/qemu_cortex_m3_ti_lm3s6965/zephyr/homework.ring_buf/twister/testsuite_extra.conf'
+     - 'L:/Github/Curso_Zephyr/zephyr-course/twister-out/qemu_cortex_m3_ti_lm3s6965/zephyr/homework.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+    user-files:
+     - 'L:/Github/Curso_Zephyr/zephyr-course/tests/ring_buf/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/lnmar/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.2.0'
+    zephyr-base: 'L:/Github/Curso_Zephyr/deps/zephyr'
+version: '0.1.0'
